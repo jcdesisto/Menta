@@ -2,7 +2,7 @@
 
 **A calmer daily ritual for a sharper mind.** Timed mental math practice that builds the habit and finds your weak spots.
 
-**[Try it live →](https://bats-tomato-45863663.figma.site/)**
+**[Try it live →](menta-jcd.vercel.app)**
 
 ![Menta screenshot](screenshot.png)
 
